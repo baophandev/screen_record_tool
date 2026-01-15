@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Trình Quay Màn Hình & Ghi Âm</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="container">
+            <h1>🎬 Quay Màn Hình & Ghi Âm</h1>
+            <p>Ghi lại video màn hình và âm thanh từ bất kỳ tab nào.</p>
+            <div class="controls">
+                <button id="startBtn">Bắt đầu quay</button>
+                <button id="stopBtn" disabled>Dừng quay</button>
+            </div>
+            <div class="video-player">
+                <video id="videoPlayback" controls></video>
+                <a id="downloadLink" class="download-button" style="display: none;">Tải xuống video</a>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+
+</html>
